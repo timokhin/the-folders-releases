@@ -7,16 +7,16 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         <description>Обновления The Folders</description>
         <language>ru</language>
         <item>
-            <title>1.7.1</title>
-            <pubDate>Fri, 27 Nov 2026 11:46:06 +0300</pubDate>
-            <sparkle:version>17</sparkle:version>
-            <sparkle:shortVersionString>1.7.1</sparkle:shortVersionString>
+            <title>1.7.2</title>
+            <pubDate>Sun, 29 Nov 2026 20:25:47 +0300</pubDate>
+            <sparkle:version>18</sparkle:version>
+            <sparkle:shortVersionString>1.7.2</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>26.6</sparkle:minimumSystemVersion>
-            <sparkle:releaseNotesLink sparkle:edSignature="+NHWSv8hrdmh2UNCtk23wE4Gc3xRXi/nYiiVHZhIuPwy8diCoUu5n72fRJIqunW/qWjEJtpcJBewlUxN9bElCw==" sparkle:length="841">https://timokhin.github.io/the-folders-releases/release-notes/The-Folders-1.7.1.md</sparkle:releaseNotesLink>
-            <enclosure url="https://github.com/timokhin/the-folders-releases/releases/download/v1.7.1/The-Folders-1.7.1.zip" length="9363944" type="application/octet-stream" sparkle:edSignature="KHrA1VrPtATVp1a76eQefTJDu12Wk9+k/KRCgfYkPm3xQSvZX7m/Ii0IZrJsjaQyWOMJ1FbX12kiTomzQi/aAw=="></enclosure>
+            <sparkle:releaseNotesLink sparkle:edSignature="9Luc8TOdWecGwUVz0JHLv3e1jhzCGV95E9IILWMr6EPMn8nRDA699IBIEXr9o9Vw6k/QzZvr8hUN9ztfI0ppAg==" sparkle:length="851">https://timokhin.github.io/the-folders-releases/release-notes/The-Folders-1.7.2.md</sparkle:releaseNotesLink>
+            <enclosure url="https://github.com/timokhin/the-folders-releases/releases/download/v1.7.2/The-Folders-1.7.2.zip" length="9549474" type="application/octet-stream" sparkle:edSignature="8X5vWIRTTK5gWW4b4Yaji+NX0gYeJrTErA9i/RdFsMsC0EZyec5YDx/OwQqyuWcifjQELWMSJrZoqI3Ue7veBg=="></enclosure>
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: G2dHFj89LJkExZfI6zBUWrkQFYsajeXqglmas4Z2Bj80ImAlSyicsNh9jkUGMxDrtKpOskX0FpD7g+y+dtbHCg==
+edSignature: /+tCbJkrRS9z1Xi4PC+FkiWk0y43FmlzsWShMv/n02HCesGYFo05x9kkYeUmKTzFJarMUNAjpuHOijiHmcdDBw==
 length: 1546
 -->
